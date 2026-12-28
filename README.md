@@ -2,6 +2,8 @@
 
 A two-player Tic-Tac-Toe game for one screen, built with React.
 
+**Live demo:** https://xtictactoe-sage.vercel.app
+
 ## Features
 
 - X and O take turns, and X always starts.
